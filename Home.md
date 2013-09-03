@@ -1,4 +1,4 @@
-Welcome to the any-document-viewer wiki!
+Welcome to the wiki!
 
 <ul>
     <li>
