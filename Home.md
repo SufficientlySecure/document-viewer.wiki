@@ -17,27 +17,6 @@ Please note:
 
 Document Viewer uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further instructions on how to do that. All MIME types supported by Document Viewer can be found in the Wiki section of the developer's website.
 
-
-<ul>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki">Home</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_Changelog">Old_Changelog</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_Development">Old_Development</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_FAQ">Old_FAQ</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_Mimetypes">Old_Mimetypes</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_Preferences">Old_Preferences</a></strong>
-    </li>
-    <li>
-      <strong><a href="/dschuermann/any-document-viewer/wiki/Old_Summary">Old_Summary</a></strong>
-    </li>
-  </ul>
+## TODO: Old Pages that need cleanup
+- [[Old_FAQ|Old_FAQ]]
+- [[Old_Preferences|Old_Preferences]]
