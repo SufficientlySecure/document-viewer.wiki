@@ -1,7 +1,8 @@
-Content:
+## Content
 - [[Mimetypes|Mimetypes]]
 - [[Available Intents (for developers)|Intents]]
 
+## Introduction
 Document Viewer is a highly customizable document viewer for Android. Document Viewer supports the following ebook and document formats: DjVU, PDF, XPS (OpenXPS), FictionBook (fb2 and fb2.zip), Comics Book formats (cbz), EPUB and RTF.
 
 Collaboration with electronic publication sites and access to online ebook catalogs is allowed by the supported [OPDS](http://en.wikipedia.org/wiki/OPDS Open Publication Distribution System) protocol.
