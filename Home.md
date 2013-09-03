@@ -1,5 +1,5 @@
 Content:
-- [Intents](Intents)
+- [[Intents|Intents]]
 
 Document Viewer is a highly customizable document viewer for Android. Document Viewer supports the following ebook and document formats: DjVU, PDF, XPS (OpenXPS), FictionBook (fb2 and fb2.zip), Comics Book formats (cbz), EPUB and RTF.
 
