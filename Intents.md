@@ -1,4 +1,3 @@
-
 ## Starting book viewer activity from other Android applications
 
 The following fields should be filled to call EBookDroid viewer activity: 
