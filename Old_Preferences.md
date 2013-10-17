@@ -61,39 +61,37 @@ EBookDroid preferences
 * Use native graphics: Use Android 2+ native graphics library - ON by default
 * Hardware acceleration enabled: Set if Hardware acceleration can be set by viewer - OFF by default
 * Texture bitmap size: Defines size of texture parts - possible values:
-
-*   64 <tt>*</tt> 64
-*   128 <tt>*</tt> 128
-*   256 <tt>*</tt> 256
-*   512 <tt>*</tt> 512
-*   1024 <tt>*</tt> 1024
-*   Texture filtering: Enable bilinear texture filtering - OFF by default
-*   Reuse texture bitmaps: Reuse existing texture bitmaps when page part is decoded again - ON by default
-*   Bitmap allocation hack: Use bitmap allocation tracking hack - OFF by default
-*   Early bitmap recycling: Bitmaps are manually recycled when they are removed from pool - OFF by default
-*   Reload page during zoom: Reload page during zoom if zoom changed more than 20% - OFF by default
+  * 64 <tt>*</tt> 64
+  * 128 <tt>*</tt> 128
+  * 256 <tt>*</tt> 256
+  * 512 <tt>*</tt> 512
+  * 1024 <tt>*</tt> 1024
+* Texture filtering: Enable bilinear texture filtering - OFF by default
+* Reuse texture bitmaps: Reuse existing texture bitmaps when page part is decoded again - ON by default
+* Bitmap allocation hack: Use bitmap allocation tracking hack - OFF by default
+* Early bitmap recycling: Bitmaps are manually recycled when they are removed from pool - OFF by default
+* Reload page during zoom: Reload page during zoom if zoom changed more than 20% - OFF by default
 
 ## Rendering: Rendering settings
 
-*   Split pages: Split landscape pages into two portrait - OFF by default
-*   Crop pages: Crop margins of pages (experimantal) - OFF by default
-*   Page view mode: Page view mode - possible values:
+* Split pages: Split landscape pages into two portrait - OFF by default
+* Crop pages: Crop margins of pages (experimantal) - OFF by default
+* Page view mode: Page view mode - possible values:
 
 ### Single page settings: Settings actual for single page mode
 
-*   Page align mode: How to align pages - possible values:
-
-*   By width
-*   By height
-*   Automatic
-*   Animation type: Select type of transition animation - possible values:
+* Page align mode: How to align pages - possible values:
+  * By width
+  * By height
+  * Automatic
+* Animation type: Select type of transition animation - possible values:
 
 ### Post–processing effects: Post–processing effects
 
-*   Night mode: Use white symbols on black background - OFF by default
-*   Contrast: Contrast correction level (0 – 1000, 100 by default) - 100 by default
-*   Exposure: Exposure correction level (0 – 200, 100 by default) - 100 by default
-*   Auto levels: Use auto levels correction - OFF by default
+* Night mode: Use white symbols on black background - OFF by default
+* Contrast: Contrast correction level (0 – 1000, 100 by default) - 100 by default
+* Exposure: Exposure correction level (0 – 200, 100 by default) - 100 by default
+* Auto levels: Use auto levels correction - OFF by default
 
 ### Format specific: Settings for each individual file format
 
@@ -101,48 +99,49 @@ EBookDroid preferences
 
 ##### DJVU: DJVU format specific settings
 
-*   Rendering mode: Page rendering mode - possible values:
+* Rendering mode: Page rendering mode - possible values:
 
 ##### PDF: PDF format specific settings
 
-*   Use custom DPI: Define custom DPI values below - OFF by default
-*   X DPI: X DPI - 120 by default
-*   Y DPI: Y DPI - 120 by default
+* Use custom DPI: Define custom DPI values below - OFF by default
+* X DPI: X DPI - 120 by default
+* Y DPI: Y DPI - 120 by default
 
 ##### FB2: FB2 format specific settings
 
-*   Font size: Base font size - possible values:
-
-*   Tiny
-*   Small
-*   Normal
-*   Large
-*   Huge
-*   Enable Hyphenation: Experimental Hyphenation implementation - OFF by default
+* Font size: Base font size - possible values:
+  * Tiny
+  * Small
+  * Normal
+  * Large
+  * Huge
+* Enable Hyphenation: Experimental Hyphenation implementation - OFF by default
 
 ## Book settings: Current book settings
 
-*   Split pages: Split landscape pages into two portrait - OFF by default
-*   Crop pages: Crop margins of pages (experimantal) - OFF by default
-*   Page view mode: Page view mode - possible values:
+* Split pages: Split landscape pages into two portrait - OFF by default
+* Crop pages: Crop margins of pages (experimantal) - OFF by default
+* Page view mode: Page view mode - possible values:
 
 ### Single page settings: Settings actual for single page mode
 
-*   Page align mode: How to align pages - possible values:
-
-*   By width*   By height*   Automatic*   Animation type: Select type of transition animation - possible values:
+* Page align mode: How to align pages - possible values:
+  * By width
+  * By height
+  * Automatic
+* Animation type: Select type of transition animation - possible values:
 
 ### Post–processing effects: Post–processing effects
 
-*   Night mode: Use white symbols on black background - OFF by default
-*   Contrast: Contrast correction level (0 – 1000, 100 by default) - 100 by default
-*   Exposure: Exposure correction level (0 – 200, 100 by default) - 100 by default
-*   Auto levels: Use auto levels correction - OFF by default
+* Night mode: Use white symbols on black background - OFF by default
+* Contrast: Contrast correction level (0 – 1000, 100 by default) - 100 by default
+* Exposure: Exposure correction level (0 – 200, 100 by default) - 100 by default
+* Auto levels: Use auto levels correction - OFF by default
 
 ## File Browser: File browser and file types settings
 
-*   Use bookcase view: Use bookcase view instead of lists - ON by default
-*   Auto Scan directory: Directory for automatic files search - /sdcard by default
+* Use bookcase view: Use bookcase view instead of lists - ON by default
+* Auto Scan directory: Directory for automatic files search - /sdcard by default
 
 ### Files Types: Files Types for Show in library
 * .djvu: Show DjVu files - ON by default
@@ -153,4 +152,4 @@ EBookDroid preferences
 * .cbz: Show CBZ files - ON by default
 * .cbr: Show CBR files - ON by default
 * .fb2: Show FB2 files - ON by default
- </li><li>.fb2.zip: Show FB2.ZIP files - ON by default
+* .fb2.zip: Show FB2.ZIP files - ON by default
