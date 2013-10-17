@@ -2,68 +2,65 @@ EBookDroid preferences
 
 ##User interface: User interface settings
 
-  * Load recent: Auto loading last opened book on app start - OFF by default
-  * Confirm closing: Ask close confirmation on Back pressed - OFF by default
-  * Brightness: Set the overall image brightness (0–100) - 100 by default
-  * Brightness in night mode: Apply brightness setting only in night mode - OFF by default
-  * Keep screen On: Keep screen always on - ON by default
-  * Rotation mode: How to change rotation - possible values:
-  * Force landscape
-  * Force portrait
-  * Automatic
-  * Full screen: Hide status bar. - OFF by default
-  * Show Title: Show Title. Need Document reopen!! - ON by default
-  * Page in title: Show page number in title bar - ON by default
-  * Position of page number toast: Position of page number toast - possible values:
-    * Invisible
-    * Left top corner
-    * Right top corner
-    * Left bottom corner
-    * Bottom of the screeen
-    * Right bottom corner
-  * Position of zoom toast: Position of zoom toast - possible values:
-    * Invisible
-    * Left top corner
-    * Right top corner
-    * Left bottom corner
-    * Bottom of the screeen
-    * Right bottom corner
-  * Show animation icon: Show animation or dragging icon if animation or dragging enabled - ON by default
+* Load recent: Auto loading last opened book on app start - OFF by default
+* Confirm closing: Ask close confirmation on Back pressed - OFF by default
+* Brightness: Set the overall image brightness (0–100) - 100 by default
+* Brightness in night mode: Apply brightness setting only in night mode - OFF by default
+* Keep screen On: Keep screen always on - ON by default
+* Rotation mode: How to change rotation - possible values:
+* Force landscape
+* Force portrait
+* Automatic
+* Full screen: Hide status bar. - OFF by default
+* Show Title: Show Title. Need Document reopen!! - ON by default
+* Page in title: Show page number in title bar - ON by default
+* Position of page number toast: Position of page number toast - possible values:
+  * Invisible
+  * Left top corner
+  * Right top corner
+  * Left bottom corner
+  * Bottom of the screeen
+  * Right bottom corner
+* Position of zoom toast: Position of zoom toast - possible values:
+  * Invisible
+  * Left top corner
+  * Right top corner
+  * Left bottom corner
+  * Bottom of the screeen
+  * Right bottom corner
+* Show animation icon: Show animation or dragging icon if animation or dragging enabled - ON by default
 
 ## Touch and Scrolling: Touch and scrolling preferences
 
-*   Enable taps: Use Tap Configuration to define tap regions and actions - ON by default
-*   Scroll height: Set height for scroll - 50 by default
-*   Touch processing delay: Touch processing delay (in milliseconds) - 50 by default
-*   Animate scrolling: Animate scrolling in scroll modes - ON by default
+* Enable taps: Use Tap Configuration to define tap regions and actions - ON by default
+* Scroll height: Set height for scroll - 50 by default
+* Touch processing delay: Touch processing delay (in milliseconds) - 50 by default
+* Animate scrolling: Animate scrolling in scroll modes - ON by default
 
 ## Performance settings: Performance settings
 
-*   Pages in memory: Number of pages to store in memory - 0 by default
+* Pages in memory: Number of pages to store in memory - 0 by default
 
 ### Low level application preferences (Applied after document reload): Low level application preferences
 
-*   Document viewer implementation: Defines viewer class - possible values:
-
-*   Based on android.view.View
-*   Based on android.view.SurfaceView
-*   Decode thread priority: Defines decode thread priority - possible values:
-
-*   Lowest
-*   Lower
-*   Normal
-*   Higher
-*   Highest
-*   Surface draw thread priority: Defines surface draw thread priority - possible values:
-
-*   Lowest
-*   Lower
-*   Normal
-*   Higher
-*   Highest
-*   Use native graphics: Use Android 2+ native graphics library - ON by default
-*   Hardware acceleration enabled: Set if Hardware acceleration can be set by viewer - OFF by default
-*   Texture bitmap size: Defines size of texture parts - possible values:
+* Document viewer implementation: Defines viewer class - possible values:
+  * Based on android.view.View
+  * Based on android.view.SurfaceView
+* Decode thread priority: Defines decode thread priority - possible values:
+  * Lowest
+  * Lower
+  * Normal
+  * Higher
+  * Highest
+* Surface draw thread priority: Defines surface draw thread priority - possible values:
+  * Lowest
+  * Lower
+  * Normal
+  * Higher
+  * Highest
+* Use native graphics: Use Android 2+ native graphics library - ON by default
+* Hardware acceleration enabled: Set if Hardware acceleration can be set by viewer - OFF by default
+* Texture bitmap size: Defines size of texture parts - possible values:
 
 *   64 <tt>*</tt> 64
 *   128 <tt>*</tt> 128
