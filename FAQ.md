@@ -6,11 +6,11 @@ There are many apps on the F-Droid that allow you to see and save the log file d
 
 ###How can I  have Document Viewer automatically open a certain type of file using an external file manager?
 
-EbookDroid uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further istructions on how to do that. All MIME types supported by Document Viewer are listed [[here|Mimetypes]]. 
+Document Viewer uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further instructions on how to do that. All MIME types supported by Document Viewer are listed [[here|Mimetypes]]. 
 
-###How can I maximize viewable area in Ebookdroid?
+###How can I maximize viewable area in Document Viewer?
 
-EbookDroid offers several features to make the most out of the - usually scarce - screen real estate of tablets and smartphones. Apart from the ordinary zoom level (manually selectable either by pinching in and out or by means of a slider at the bottom of the screen), the following methods can be used to magnify relevant parts of a document: 
+Document Viewer offers several features to make the most out of the - usually scarce - screen real estate of tablets and smartphones. Apart from the ordinary zoom level (manually selectable either by pinching in and out or by means of a slider at the bottom of the screen), the following methods can be used to magnify relevant parts of a document: 
 
   * Split pages
   * Automatic crop margins
@@ -83,7 +83,7 @@ By default Document Viewer has two tapping areas at the top and bottom of the sc
 
 Document Viewer requires Internet access in order to provide OPDS functionality. Unlike many other e-book readers on the market, Document Viewer is open source, which means that everyone can read the source code and see what the program does and does not. You do not have to trust the developers: if you are not into software developing, you can ask a programmer you personally trust to look at the source code to see if something muddy is going on. 
 
-###On my device, EBookdroid is too slow for my tastes: can I speed it up a bit?
+###On my device, Document Viewer is too slow for my tastes: can I speed it up a bit?
 
 The first thing to do is getting a version of Document Viewer optimized for your device's particular architecture. Please refer to the download page on this website for versions optimized for different architectures (like for Arm A8 or A9 with Neon support). 
 
