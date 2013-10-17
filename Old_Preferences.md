@@ -1,12 +1,27 @@
 EBookDroid preferences 
 
-## <a name="User_interface:_User_interface_settings"></a>User interface: User interface settings[](#User_interface:_User_interface_settings)
+##User interface: User interface settings
 
-*   Load recent: Auto loading last opened book on app start - OFF by default*   Confirm closing: Ask close confirmation on Back pressed - OFF by default*   Brightness: Set the overall image brightness (0–100) - 100 by default*   Brightness in night mode: Apply brightness setting only in night mode - OFF by default*   Keep screen On: Keep screen always on - ON by default*   Rotation mode: How to change rotation - possible values:
-
-*   Force landscape*   Force portrait*   Automatic*   Full screen: Hide status bar. - OFF by default*   Show Title: Show Title. Need Document reopen!! - ON by default*   Page in title: Show page number in title bar - ON by default*   Position of page number toast: Position of page number toast - possible values:
-
-*   Invisible*   Left top corner*   Right top corner*   Left bottom corner*   Bottom of the screeen*   Right bottom corner*   Position of zoom toast: Position of zoom toast - possible values:
+  * Load recent: Auto loading last opened book on app start - OFF by default
+  * Confirm closing: Ask close confirmation on Back pressed - OFF by default
+  * Brightness: Set the overall image brightness (0–100) - 100 by default
+  * Brightness in night mode: Apply brightness setting only in night mode - OFF by default
+  * Keep screen On: Keep screen always on - ON by default
+  * Rotation mode: How to change rotation - possible values:
+  * Force landscape
+  * Force portrait
+  * Automatic
+  * Full screen: Hide status bar. - OFF by default
+  * Show Title: Show Title. Need Document reopen!! - ON by default
+  * Page in title: Show page number in title bar - ON by default
+  * Position of page number toast: Position of page number toast - possible values:
+    * Invisible
+    *   Left top corner
+    *   Right top corner
+    *   Left bottom corner
+    *   Bottom of the screeen
+    *   Right bottom corner
+    *   Position of zoom toast: Position of zoom toast - possible values:
 
 *   Invisible*   Left top corner*   Right top corner*   Left bottom corner*   Bottom of the screeen*   Right bottom corner*   Show animation icon: Show animation or dragging icon if animation or dragging enabled - ON by default
 
