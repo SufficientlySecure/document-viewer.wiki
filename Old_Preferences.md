@@ -16,14 +16,19 @@ EBookDroid preferences
   * Page in title: Show page number in title bar - ON by default
   * Position of page number toast: Position of page number toast - possible values:
     * Invisible
-    *   Left top corner
-    *   Right top corner
-    *   Left bottom corner
-    *   Bottom of the screeen
-    *   Right bottom corner
-    *   Position of zoom toast: Position of zoom toast - possible values:
-
-*   Invisible*   Left top corner*   Right top corner*   Left bottom corner*   Bottom of the screeen*   Right bottom corner*   Show animation icon: Show animation or dragging icon if animation or dragging enabled - ON by default
+    * Left top corner
+    * Right top corner
+    * Left bottom corner
+    * Bottom of the screeen
+    * Right bottom corner
+  * Position of zoom toast: Position of zoom toast - possible values:
+    * Invisible
+    * Left top corner
+    * Right top corner
+    * Left bottom corner
+    * Bottom of the screeen
+    * Right bottom corner
+  * Show animation icon: Show animation or dragging icon if animation or dragging enabled - ON by default
 
 ## <a name="Touch_and_Scrolling:_Touch_and_scrolling_preferences"></a>Touch and Scrolling: Touch and scrolling preferences[](#Touch_and_Scrolling:_Touch_and_scrolling_preferences)
 
