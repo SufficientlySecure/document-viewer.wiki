@@ -6,19 +6,20 @@ There are many apps on the Market/F-Droid that allow you to see and save the log
 
 ###How can I  have EBookDroid automatically open a certain type of file using an external file manager?
 
-EbookDroid uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further istructions on how to do that. All MIME types supported by EBookDroid are listed [here](/p/ebookdroid/wiki/MimeTypes). 
+EbookDroid uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further istructions on how to do that. All MIME types supported by EBookDroid are listed [[here|Mimetypes]]. 
 
-## <a name="Q:_How_can_I_maximize_viewable_area_in_Ebookdroid?"></a>Q: How can I maximize viewable area in Ebookdroid?[](#Q:_How_can_I_maximize_viewable_area_in_Ebookdroid?)
-
-## <a name="A:"></a>A:[](#A:)
+###How can I maximize viewable area in Ebookdroid?
 
 EbookDroid offers several features to make the most out of the - usually scarce - screen real estate of tablets and smartphones. Apart from the ordinary zoom level (manually selectable either by pinching in and out or by means of a slider at the bottom of the screen), the following methods can be used to magnify relevant parts of a document: 
 
-*   Split pages*   Automatic crop margins*   Manually crop margins (select and lock viewable area)*   Zoom to a selected column of text
+  * Split pages
+  * Automatic crop margins
+  * Manually crop margins (select and lock viewable area)
+  * Zoom to a selected column of text
 
 These methods are not necessarily mutually exclusive as it is for example possible to split a landscape page into two portrait pages, each one with its own margins automatically cropped and it will still be possible to zoom in and out of single columns of text with a simple gesture. Please note that all these features can be applied on a per book basis, as EBookDroid will remember each book's specific settings. 
 
-### <a name="Split_pages"></a>Split pages[](#Split_pages)
+#### Split pages
 
 Some documents show two pages side by side in a single landscape view. EBookDroid can show half landscape page at the time in portrait mode, effectively splitting a single large landscape page into two subsequent portrait pages. This functionality is easily accessed by checking "Split page" in the More... View... menu. It can also be set as a default behavior for all books, although you'll rarely need to do so. 
 
