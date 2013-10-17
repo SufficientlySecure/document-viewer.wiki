@@ -1,6 +1,7 @@
 ## Content
 - [[FAQ|FAQ]]
 - [[Mimetypes|Mimetypes]]
+- [[Preferences|Preferences]]
 - [[Available Intents (for developers)|Intents]]
 
 ## Introduction
@@ -17,6 +18,3 @@ If the issues are related to a particular document, don't forget to attach it to
 Please note:
 
 Document Viewer uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further instructions on how to do that. All MIME types supported by Document Viewer can be found in the Wiki section of the developer's website.
-
-## TODO: Old Pages that need cleanup
-- [[Old_Preferences|Old_Preferences]]
