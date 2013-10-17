@@ -61,11 +61,11 @@ EBookDroid preferences
 * Use native graphics: Use Android 2+ native graphics library - ON by default
 * Hardware acceleration enabled: Set if Hardware acceleration can be set by viewer - OFF by default
 * Texture bitmap size: Defines size of texture parts - possible values:
-  * 64 <tt>*</tt> 64
-  * 128 <tt>*</tt> 128
-  * 256 <tt>*</tt> 256
-  * 512 <tt>*</tt> 512
-  * 1024 <tt>*</tt> 1024
+  * 64x64
+  * 128x128
+  * 256x256
+  * 512x512
+  * 1024x1024
 * Texture filtering: Enable bilinear texture filtering - OFF by default
 * Reuse texture bitmaps: Reuse existing texture bitmaps when page part is decoded again - ON by default
 * Bitmap allocation hack: Use bitmap allocation tracking hack - OFF by default
