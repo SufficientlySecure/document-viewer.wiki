@@ -31,7 +31,7 @@ This option can be set as a default for all books (by checking it in the General
 
 When (automatic) Crop Margins is enabled, you can zoom in by pinching in and return to the cropped version of the page by simply zooming out. 
 
-### <a name="Crop_margins_(manual)"></a>Crop margins (manual)[](#Crop_margins_(manual))
+#### Crop margins (manual)
 
 Sometimes it is useful to be able to manually select a specific portion of page to be shown on screen and lock that particular view. This is the case when the document has a structure that would fool the algorithm used by the automatic Crop Margin function, or when it is preferable to a have a fixed sized (albeit enhanced) viewable area, or simply when the relevant content is only part of the complete content on the page. 
 
@@ -39,7 +39,10 @@ For example, some whitepapers carry disclaimers or website addresses on the side
 
 The Manual Crop menu works in every visualization mode but _it can only be set in **single page** mode_. It can be accessed via the View... menu by selecting "**Manual Crop**". If you are in Single Page mode, you will be presentend with a customizable rectangular selection on top of the current (single) page.  By dragging handles at the opposite corners of the rectangular selection, you will be able to define the portion of the page that will be shown on the screen (viewable area). Once you are satisfied with your selection, _double tap_ inside the area. This will bring up a context menu with the following relevant options: 
 
-*   Crop current page only*   Crop all pages*   Crop all even (odd) pages*   Crop even and odd pages, symmetrically
+  * Crop current page only
+  * Crop all pages
+  * Crop all even (odd) pages
+  * Crop even and odd pages, symmetrically
 
 EBookDroid can crop all pages with the same area pattern, but it can also crop even and odd pages with vertically symmetric area patterns, or with two different patterns. This will allow you to maximize content magnification in virtually every document. 
 
@@ -53,41 +56,34 @@ Once you have set the desired viewable area with Manual Crop, you can scroll, ch
 
 You can remove manual crop settings via the same menu you use to set them: View... , "Manual crop", double click on the selected area and then choose one of the options: 
 
-*   Remove crop settings from current page(s)*   Remove all crop setting
+  * Remove crop settings from current page(s)
+  * Remove all crop setting
 
 The first option will remove any (manual) crop settings associated with the current page or set of pages. This means that it can be used to remove crop settings from a single page, from all pages, from all even (or odd, but not both) pages, according to what had previously been chosen. To remove all (manual) crop settings from the selected document just choose "Remove all crop settings". This won't affect the automatic crop setting the document might have. 
 
 The last option in Manual Crop settings,  
 
-*   Return to area selection
+  * Return to area selection
 
 simply takes you back to the area selection screen. You can exit the Manual Crop submenu by using the back button on your device. 
 
-### <a name="Zoom_to_column"></a>Zoom to column[](#Zoom_to_column)
+#### Zoom to column
 
 Zoom to Column is a feature that allows you to fit the width of a selected column to the screen. This is useful for reading multiple column documents, like newspapers, magazines, scientific papers, some textbooks and whitepapers. There is no menu to directly access this feature, whose action can be associated to a particular gesture (a tap, a long tap or a double tap, whatever suits you) in the "Tap Configuration" menu.  Repeating the gesture on the magnified column will take you back at the previous level of magnification (be it full page, a custom level or one imposed via automatic or manual crop settings). 
 
-## <a name="Q:_When_I_try_to_select_the_area_for_Manual_Crop_nothing_happens"></a>Q: When I try to select the area for Manual Crop nothing happens. Why?[](#Q:_When_I_try_to_select_the_area_for_Manual_Crop_nothing_happens)
-
-## <a name="A:"></a>A:[](#A:)
+###When I try to select the area for Manual Crop nothing happens. Why?
 
 Although the viewable area selection affects all viewing modes, setting the area for Manual Crop requires your document to be displayed in Single Page mode. Please turn on Single Page mode before trying to set Manual Crop's viewable area, otherwise you will not be able to see the resizable rectangular selection superposed to the current (single) page. 
 
-## <a name="Q:_Why_can_I_turn_pages_only_in_vertical?"></a>Q: Why can I turn pages only in vertical?[](#Q:_Why_can_I_turn_pages_only_in_vertical?)
-
-## <a name="A:"></a>A:[](#A:)
+###Why can I turn pages only in vertical?
 
 By default EBookDroid has two tapping areas at the top and bottom of the screen that allow you to turn pages up and down. This is the most natural way to navigate a document in small devices like mobile phones and smartphones.  You can add your own tapping areas by means of the "Configure Taps" menu. You can have both vertical and horizontal tapping areas. 
 
-## <a name="Q:_Why_does_EBookDroid_need_to_access_the_Internet?_Do_you_colle"></a>Q: Why does EBookDroid need to access the Internet? Do you collect data when I am not looking?[](#Q:_Why_does_EBookDroid_need_to_access_the_Internet?_Do_you_colle)
-
-## <a name="A:"></a>A:[](#A:)
+###Why does EBookDroid need to access the Internet? Do you collect data when I am not looking?
 
 EBookDroid requires Internet access in order to provide OPDS functionality. Unlike many other e-book readers on the market, EBookDroid is open source, which means that everyone can read the source code and see what the program does and does not. You do not have to trust the developers: if you are not into software developing, you can ask a programmer you personally trust to look at the source code to see if something muddy is going on. 
 
-## <a name="Q:_On_my_device,_EBookdroid_is_too_slow_for_my_tastes:_can_I_spe"></a>Q: On my device, EBookdroid is too slow for my tastes: can I speed it up a bit?[](#Q:_On_my_device,_EBookdroid_is_too_slow_for_my_tastes:_can_I_spe)
-
-## <a name="A:"></a>A:[](#A:)
+###On my device, EBookdroid is too slow for my tastes: can I speed it up a bit?
 
 The first thing to do is getting a version of EBookDroid optimized for your device's particular architecture. Please refer to the download page on this website for versions optimized for different architectures (like for Arm A8 or A9 with Neon support). 
 
