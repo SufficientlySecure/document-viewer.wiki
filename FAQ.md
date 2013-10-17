@@ -2,7 +2,7 @@
 
 Connect your device to a PC running Android SDK and issue the command ``adb logcat``.
 
-There are many apps on the Market/F-Droid that allow you to see and save the log file directly on the device. For example: Catlog, aLogcat
+There are many apps on the F-Droid that allow you to see and save the log file directly on the device. For example: Catlog, aLogcat
 
 ###How can I  have Document Viewer automatically open a certain type of file using an external file manager?
 
