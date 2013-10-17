@@ -1,20 +1,10 @@
-Q: How do I obtain the program's log file?[](#Q:_How_do_I_obtain_the_program)</h2>
+###How do I obtain the program's log file?
 
-## <a name="A:"></a>A:[](#A:)
+Connect your device to a PC running Android SDK and issue the command ``adb logcat``.
 
-### <a name="1._On_the_PC,_using_Android_SDK"></a>1. On the PC, using Android SDK[](#1._On_the_PC,_using_Android_SDK)
+There are many apps on the Market/F-Droid that allow you to see and save the log file directly on the device. For example: Catlog, aLogcat
 
-Connect your device to a PC running Android SDK and issue the command _"adb logcat"_. 
-
-### <a name="2._On_the_device"></a>2. On the device[](#2._On_the_device)
-
-There are many apps on the Market that allow you to see and save the log file directly on the device. For example: 
-
-*   [https://market.android.com/details?id=com.nolanlawson.logcat](https://market.android.com/details?id=com.nolanlawson.logcat)*   [https://market.android.com/details?id=org.jtb.alogcat](https://market.android.com/details?id=org.jtb.alogcat)
-
-## <a name="Q:_How_can_I__have_EBookDroid_automatically_open_a_certain_type"></a>Q: How can I  have EBookDroid automatically open a certain type of file using an external file manager?[](#Q:_How_can_I__have_EBookDroid_automatically_open_a_certain_type)
-
-## <a name="A:"></a>A:[](#A:)
+###How can I  have EBookDroid automatically open a certain type of file using an external file manager?
 
 EbookDroid uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further istructions on how to do that. All MIME types supported by EBookDroid are listed [here](/p/ebookdroid/wiki/MimeTypes). 
 
