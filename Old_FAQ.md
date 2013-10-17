@@ -23,7 +23,7 @@ These methods are not necessarily mutually exclusive as it is for example possib
 
 Some documents show two pages side by side in a single landscape view. EBookDroid can show half landscape page at the time in portrait mode, effectively splitting a single large landscape page into two subsequent portrait pages. This functionality is easily accessed by checking "Split page" in the More... View... menu. It can also be set as a default behavior for all books, although you'll rarely need to do so. 
 
-### <a name="Crop_margins_(automatic)"></a>Crop margins (automatic)[](#Crop_margins_(automatic))
+#### Crop margins (automatic)
 
 Most documents (books, whitepapers, tutorials)share a page layout characterized by wide empty margins around the page's content. While this is usually desirable in a printed document, it represents a waste of screen real estate on handheld devices such as smartphones and tablets. By checking the option "**Crop margins**" in the View... menu, you can have EBookDroid automatically strip those margins away for you.  
 
