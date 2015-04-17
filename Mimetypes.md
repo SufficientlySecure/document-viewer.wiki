@@ -7,7 +7,8 @@ Supported Mime Types[](#Supported_Mime_Types)</h1><table class="wikitable"><tbod
 <tr><td style="border: 1px solid #ccc; padding: 5px;">      </td><td style="border: 1px solid #ccc; padding: 5px;">           </td><td style="border: 1px solid #ccc; padding: 5px;"> image/x-djvu </td></tr> 
 <tr><td style="border: 1px solid #ccc; padding: 5px;"> XPS  </td><td style="border: 1px solid #ccc; padding: 5px;"> .xps      </td><td style="border: 1px solid #ccc; padding: 5px;"> application/vnd.ms-xpsdocument</td></tr> 
 <tr><td style="border: 1px solid #ccc; padding: 5px;">      </td><td style="border: 1px solid #ccc; padding: 5px;"> .oxps     </td><td style="border: 1px solid #ccc; padding: 5px;"> application/oxps</td></tr> 
-<tr><td style="border: 1px solid #ccc; padding: 5px;"> CBZ  </td><td style="border: 1px solid #ccc; padding: 5px;"> .cbz      </td><td style="border: 1px solid #ccc; padding: 5px;"> application/x-cbz </td></tr> 
+<tr><td style="border: 1px solid #ccc; padding: 5px;"> CBZ  </td><td style="border: 1px solid #ccc; padding: 5px;"> .cbz      </td><td style="border: 1px solid #ccc; padding: 5px;"> application/x-cbz </td></tr>
+<tr><td style="border: 1px solid #ccc; padding: 5px;"> EPUB  </td><td style="border: 1px solid #ccc; padding: 5px;"> .epub      </td><td style="border: 1px solid #ccc; padding: 5px;"> application/epub+zip </td></tr> 
 <tr><td style="border: 1px solid #ccc; padding: 5px;"> FB2 </td><td style="border: 1px solid #ccc; padding: 5px;"> .fb2 </td><td style="border: 1px solid #ccc; padding: 5px;"> application/fb2 </td></tr> 
 <tr><td style="border: 1px solid #ccc; padding: 5px;"> </td><td style="border: 1px solid #ccc; padding: 5px;"> .fb2.zip </td><td style="border: 1px solid #ccc; padding: 5px;"> application/x-fb2 </td></tr> 
 <tr><td style="border: 1px solid #ccc; padding: 5px;"> </td><td style="border: 1px solid #ccc; padding: 5px;"> </td><td style="border: 1px solid #ccc; padding: 5px;"> text/fb2+xml </td></tr>
