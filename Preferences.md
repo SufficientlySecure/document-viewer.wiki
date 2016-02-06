@@ -1,5 +1,3 @@
-EBookDroid preferences 
-
 ##User interface: User interface settings
 
 * Load recent: Auto loading last opened book on app start - OFF by default
