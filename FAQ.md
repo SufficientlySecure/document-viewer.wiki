@@ -1,6 +1,6 @@
 ###Why does Document Viewer need Full Network Access permissions?
 
-TODO (maybe it relates to the ability to connect to OPDS catalogs?)
+To download PDF files directly using a URL and for ODPS support.
 
 ###How do I obtain the program's log file?
 
