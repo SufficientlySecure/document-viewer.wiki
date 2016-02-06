@@ -1,6 +1,6 @@
 ## Starting book viewer activity from other Android applications
 
-The following fields should be filled to call EBookDroid viewer activity: 
+The following fields should be filled to call Document Viewer's viewer activity: 
 
 * action - ``android.intent.action.VIEW``
 * uri - path to the book's file
