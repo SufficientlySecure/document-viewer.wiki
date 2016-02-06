@@ -1,3 +1,7 @@
+###Why does Document Viewer need Full Network Access permissions?
+
+TODO (maybe it relates to the ability to connect to OPDS catalogs?)
+
 ###How do I obtain the program's log file?
 
 Connect your device to a PC running Android SDK and issue the command ``adb logcat``.
