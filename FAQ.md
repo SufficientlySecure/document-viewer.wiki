@@ -1,18 +1,18 @@
-###Why does Document Viewer need Full Network Access permissions?
+### Why does Document Viewer need Full Network Access permissions?
 
 To download PDF files directly using a URL and for ODPS support.
 
-###How do I obtain the program's log file?
+### How do I obtain the program's log file?
 
 Connect your device to a PC running Android SDK and issue the command ``adb logcat``.
 
 There are many apps on the F-Droid that allow you to see and save the log file directly on the device. For example: Catlog, aLogcat
 
-###How can I  have Document Viewer automatically open a certain type of file using an external file manager?
+### How can I  have Document Viewer automatically open a certain type of file using an external file manager?
 
 Document Viewer uses MIME types to handle different file types. Unfortunately, Android's and many other file managers might not support all MIME types. When this happens, you will not be able to open said files directly from the file manager. Some file managers allow you to add new MIME types and associate them with the corresponding file extensions. Refer to your file manager manual to get further instructions on how to do that. All MIME types supported by Document Viewer are listed [[here|Mimetypes]]. 
 
-###How can I maximize viewable area in Document Viewer?
+### How can I maximize viewable area in Document Viewer?
 
 Document Viewer offers several features to make the most out of the - usually scarce - screen real estate of tablets and smartphones. Apart from the ordinary zoom level (manually selectable either by pinching in and out or by means of a slider at the bottom of the screen), the following methods can be used to magnify relevant parts of a document: 
 
@@ -75,19 +75,19 @@ simply takes you back to the area selection screen. You can exit the Manual Crop
 
 Zoom to Column is a feature that allows you to fit the width of a selected column to the screen. This is useful for reading multiple column documents, like newspapers, magazines, scientific papers, some textbooks and whitepapers. There is no menu to directly access this feature, whose action can be associated to a particular gesture (a tap, a long tap or a double tap, whatever suits you) in the "Tap Configuration" menu.  Repeating the gesture on the magnified column will take you back at the previous level of magnification (be it full page, a custom level or one imposed via automatic or manual crop settings). 
 
-###When I try to select the area for Manual Crop nothing happens. Why?
+### When I try to select the area for Manual Crop nothing happens. Why?
 
 Although the viewable area selection affects all viewing modes, setting the area for Manual Crop requires your document to be displayed in Single Page mode. Please turn on Single Page mode before trying to set Manual Crop's viewable area, otherwise you will not be able to see the resizable rectangular selection superposed to the current (single) page. 
 
-###Why can I turn pages only in vertical?
+### Why can I turn pages only in vertical?
 
 By default Document Viewer has two tapping areas at the top and bottom of the screen that allow you to turn pages up and down. This is the most natural way to navigate a document in small devices like mobile phones and smartphones.  You can add your own tapping areas by means of the "Configure Taps" menu. You can have both vertical and horizontal tapping areas. 
 
-###Why does Document Viewer need to access the Internet? Do you collect data when I am not looking?
+### Why does Document Viewer need to access the Internet? Do you collect data when I am not looking?
 
 Document Viewer requires Internet access in order to provide OPDS functionality. Unlike many other e-book readers on the market, Document Viewer is open source, which means that everyone can read the source code and see what the program does and does not. You do not have to trust the developers: if you are not into software developing, you can ask a programmer you personally trust to look at the source code to see if something muddy is going on. 
 
-###On my device, Document Viewer is too slow for my tastes: can I speed it up a bit?
+### On my device, Document Viewer is too slow for my tastes: can I speed it up a bit?
 
 The first thing to do is getting a version of Document Viewer optimized for your device's particular architecture. Please refer to the download page on this website for versions optimized for different architectures (like for Arm A8 or A9 with Neon support). 
 
